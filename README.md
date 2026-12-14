@@ -57,6 +57,15 @@ When observed, the circles appear large, before each shrinking in size, some tim
 The result is an illusion of circles continually appearing, falling, and then exploding, leaving behind a crater.
 This program is also capable of generating a screenshot whenever the mouse is pressed.
 
+### Web Page about social issue
+An interactive web page meant to spread awareness about the issue of social media induced isolation.
+Utilizes hyperlinks and buttons to create an interactive framework which engages the audience, while the spaced out content requires one to scroll through the page further facilitating engagement.
+
+
+
+
+
+
 
 
 
