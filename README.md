@@ -61,7 +61,7 @@ This program is also capable of generating a screenshot whenever the mouse is pr
 An interactive web page meant to spread awareness about the issue of social media induced isolation.
 Utilizes hyperlinks and buttons to create an interactive framework which engages the audience, while the spaced out content requires one to scroll through the page further facilitating engagement.
 
-
+![Interactive Web Page](https://trisssmithdaigle.github.io/webPageScreenShot.png)
 
 
 
